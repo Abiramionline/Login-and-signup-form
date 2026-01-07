@@ -1,16 +1,34 @@
-# React + Vite
+# 🔐 React Login and Signup Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive login/signup form built with **React and Vite**, featuring conditional rendering, clean UI, and dynamic form toggling. Designed to showcase React fundamentals, state management, and component-based architecture for portfolio and interview preparation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 🔄 Toggle between Login and Signup views
+- 📋 Form inputs for username and password
+- ⚛️ Conditional rendering using React state
+- 🎨 Styled with CSS for clean layout and spacing
+- ⚡ Built with Vite for fast development
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- React (JSX)
+- Vite
+- CSS3
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshot
+
+![ComfyCart Landing]![login form]
+<img width="507" height="427" alt="Login and signup form" src="https://github.com/user-attachments/assets/a28be1e1-6983-48e4-b62e-435ba29384dc" />
+
+---
+
+## 🔗 Live Demo
+
+[View App on Netlify]([https://loginandsi.netlify.app/]
+
+---
